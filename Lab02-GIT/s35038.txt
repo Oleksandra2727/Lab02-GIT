@@ -1,4 +1,4 @@
 Name: Oleksandra
-University: PJAK
+University: PJATK
 Student id: s35038
 Hello from the branch
